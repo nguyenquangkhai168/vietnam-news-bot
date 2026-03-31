@@ -1,0 +1,34 @@
+2026-03-31 16:07:04,850 [INFO] 🤖 Vietnam News Bot đang chạy...
+2026-03-31 16:07:04,851 [INFO]    Gửi lúc: 07:00 (sáng) và 17:00 (chiều)
+2026-03-31 16:08:37,318 [INFO] 🤖 Vietnam News Bot đang chạy...
+2026-03-31 16:08:37,318 [INFO]    Gửi lúc: 07:00 (sáng) và 17:00 (chiều)
+2026-03-31 16:08:37,328 [INFO] [Bot] Bắt đầu lấy tin – session: 🚀 Khởi động bot
+2026-03-31 16:08:41,009 [INFO] [RSS] Found 55 new articles
+2026-03-31 16:08:41,439 [INFO] HTTP Request: GET https://www.reuters.com/search/news?blob=vietnam&sortBy=date&dateRange=pastWeek "HTTP/1.1 401 HTTP Forbidden"
+2026-03-31 16:08:41,710 [WARNING] [Scrape:BBC Vietnam tag] Error: [Errno 11001] getaddrinfo failed
+2026-03-31 16:08:43,485 [INFO] HTTP Request: GET https://apnews.com/hub/vietnam "HTTP/1.1 200 OK"
+2026-03-31 16:08:44,063 [INFO] [Scrape] Found 3 new articles
+2026-03-31 16:08:45,376 [INFO] HTTP Request: POST https://api.telegram.org/botYOUR_BOT_TOKEN/sendMessage "HTTP/1.1 404 Not Found"
+2026-03-31 16:08:45,377 [ERROR] [Bot] Lỗi gửi Telegram: Not Found
+2026-03-31 16:15:26,754 [INFO] 🤖 Vietnam News Bot đang chạy...
+2026-03-31 16:15:26,754 [INFO]    Gửi lúc: 07:00 (sáng) và 17:00 (chiều)
+2026-03-31 16:15:26,755 [INFO] [Bot] Bắt đầu lấy tin – session: 🚀 Khởi động bot
+2026-03-31 16:15:30,789 [INFO] [RSS] Found 54 new articles
+2026-03-31 16:15:31,271 [INFO] HTTP Request: GET https://www.reuters.com/search/news?blob=vietnam&sortBy=date&dateRange=pastWeek "HTTP/1.1 401 HTTP Forbidden"
+2026-03-31 16:15:31,491 [WARNING] [Scrape:BBC Vietnam tag] Error: [Errno 11001] getaddrinfo failed
+2026-03-31 16:15:31,904 [INFO] HTTP Request: GET https://apnews.com/hub/vietnam "HTTP/1.1 200 OK"
+2026-03-31 16:15:32,198 [INFO] [Scrape] Found 3 new articles
+2026-03-31 16:15:33,479 [INFO] HTTP Request: POST https://api.telegram.org/botYOUR_BOT_TOKEN/sendMessage "HTTP/1.1 404 Not Found"
+2026-03-31 16:15:33,480 [ERROR] [Bot] Lỗi gửi Telegram: Not Found
+2026-03-31 16:17:51,199 [INFO] 🤖 Vietnam News Bot đang chạy...
+2026-03-31 16:17:51,199 [INFO]    Gửi lúc: 07:00 (sáng) và 17:00 (chiều)
+2026-03-31 16:17:51,200 [INFO] [Bot] Bắt đầu lấy tin – session: 🚀 Khởi động bot
+2026-03-31 16:17:54,933 [INFO] [RSS] Found 55 new articles
+2026-03-31 16:18:00,975 [INFO] HTTP Request: GET https://newsapi.org/v2/everything?q=%22Vietnam%22+OR+%22Viet+Nam%22&sortBy=publishedAt&pageSize=20&language=en&apiKey=49481f8bee1e47b9a452b968508c66bd "HTTP/1.1 200 OK"
+2026-03-31 16:18:00,980 [INFO] [NewsAPI] Found 20 new articles
+2026-03-31 16:18:01,413 [INFO] HTTP Request: GET https://www.reuters.com/search/news?blob=vietnam&sortBy=date&dateRange=pastWeek "HTTP/1.1 401 HTTP Forbidden"
+2026-03-31 16:18:01,664 [WARNING] [Scrape:BBC Vietnam tag] Error: [Errno 11001] getaddrinfo failed
+2026-03-31 16:18:02,051 [INFO] HTTP Request: GET https://apnews.com/hub/vietnam "HTTP/1.1 200 OK"
+2026-03-31 16:18:02,340 [INFO] [Scrape] Found 3 new articles
+2026-03-31 16:18:07,890 [INFO] HTTP Request: POST https://api.telegram.org/bot8666355140:AAGJtCTa4m9Bg4N-ZZiOP2gQ0cR6ld0jhBI/sendMessage "HTTP/1.1 200 OK"
+2026-03-31 16:18:07,892 [INFO] [Bot] Đã gửi 8 bài lên Telegram ✅
